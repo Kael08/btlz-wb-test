@@ -1,0 +1,31 @@
+{
+  "name": "btlz-wb-tariffs-service",
+  "version": "1.0.0",
+  "description": "Service for fetching and updating WB tariffs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "migrate:latest": "knex migrate:latest --knexfile dist/config/knexfile.js",
+    "migrate:make": "knex migrate:make --knexfile dist/config/knexfile.js -x ts"
+  },
+  "keywords": ["wildberries", "tariffs", "google-sheets"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "knex": "^3.1.0",
+    "pg": "^8.11.0",
+    "node-cron": "^3.0.3",
+    "googleapis": "^128.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8.10.0",
+    "typescript": "^5.9.3",
+    "ts-node": "^10.9.0"
+  }
+}
